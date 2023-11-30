@@ -7,6 +7,8 @@ Explore the #ASKnet Wiki to discover how modules and resources come together on 
 - Understand the organization and structure of training plans.
 - Discover best practices for creating effective and engaging modules.
 
+[Find more about the integration of Modules and Resources](/The-Integration-of-Moudules-and-Resources-into-#ASKtraining.md)
+
 ## Training Planner:
 - Get started with the #ASKnet Training Planner.
 - Explore the user interface and understand its functionalities.
