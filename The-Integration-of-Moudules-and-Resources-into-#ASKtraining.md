@@ -1,4 +1,8 @@
+This module guides users through the process of integrating modules and resources on #ASKtraining, providing step-by-step instructions on how to seamlessly incorporate content into the platform.
+
 # The Repository
+This unit guides you through working with the GitHub repository.
+
 ## What is a Repository
 
 A repository can be compared to a folder where files and additional subfolders are stored. A repository can have specific a name (like a folder). Additionally descriptions can be added. A repository can be public or private and only accessible to certain people. You decide who can see your content.
@@ -32,6 +36,7 @@ Forking a repository is creating new copy of an existing repository. Forking all
 <img width="650" alt="Create Fork" src="images/update_branch.png"></p>
 
 # Modules and Resources
+Explore the concept of Modules and Resources in this section, understanding what they entail and how to create them for #ASKtraining.
 
 A training program comprises three hierarchical levels. The initial level focuses on the overall training concept. Within this framework, we have `modules` at the second level, each of which contains a collection of `resources` at the third level. Both modules and resources can be either newly created or existing resources can be incorporated into a module.
 
@@ -115,6 +120,7 @@ Following image shows the link symbole provided by a heading.
 A resource can encompass various forms, such as a text document, a video, a poster, graphics, or even a tool that is required to complete the tasks within a training. 
 
 # The Integration
+Enhance your understanding of essential GitHub functions and learn how to seamlessly integrate Modules and Resources on #ASKtraining.
 ## What is a Branch
 Branches are used to work on distinct features independently, ensuring that the master branch remains unaffected by any changes. When you create a repository, the master branch serves as the default. Use other branches for development purposes, and merge their changes into the master branch once they are completed. When you fork a repository, you're essentially creating your personal branch of the master branch.
 
