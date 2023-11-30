@@ -1,4 +1,4 @@
-# Welcome to the #ASKnet Wiki!
+# Welcome to the #ASKtraining Wiki!
 
 Explore the #ASKnet Wiki to discover how modules and resources come together on our platform. This space serves as a comprehensive guide on integrating and navigating the diverse training content available.
 
