@@ -1,1 +1,18 @@
-Welcome to the Training wiki!
+# Welcome to the #ASKnet Wiki!
+
+Explore the #ASKnet Wiki to discover how modules and resources come together on our platform. This space serves as a comprehensive guide on integrating and navigating the diverse training content available.
+
+## Module and Resource Integration:
+- Learn how to contribute modules and resources.
+- Understand the organization and structure of training plans.
+- Discover best practices for creating effective and engaging modules.
+
+## Training Planner:
+- Get started with the #ASKnet Training Planner.
+- Explore the user interface and understand its functionalities.
+- Learn how to customize your training plan, including titles, descriptions, trainers, and schedules.  
+    
+Whether you're a contributor, trainer, or participant, this Wiki is designed to empower you with the knowledge to make the most of #ASKnet's training ecosystem.
+
+Start exploring and enhancing your training experience now!
+
