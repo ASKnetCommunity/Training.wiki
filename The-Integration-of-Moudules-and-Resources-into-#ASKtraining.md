@@ -1,10 +1,11 @@
-# What is a Repository
+# The Repository
+## What is a Repository
 
 A repository can be compared to a folder where files and additional subfolders are stored. A repository can have specific a name (like a folder). Additionally descriptions can be added. A repository can be public or private and only accessible to certain people. You decide who can see your content.
 
 The big difference to a simple folder (local or online) is that a repository remembers every change (what was done and by whom). In addition, the differences between the various work statuses can be seen quite clearly.
 
-# Fork a Repository
+## Fork a Repository
 
 Forking a repository is creating new copy of an existing repository. Forking allows you to freely edit a repository without affecting the original copy of the repository. Most commonly, forks are used to either propose changes to someone else’s project or to use someone else’s project as a starting point for your own idea.
 
@@ -40,9 +41,9 @@ A module represents a self-contained teaching unit centered around a specific to
 <p align="center" width="100%">
 <img width="800" alt="training structure with modules and resources" src="images/module_resource.jpeg"></p>
 
-# Creating new Modules and Resources
+## Creating new Modules and Resources
 
-## Finding the Templates
+### Finding the Templates
 
 In the forked repository of the [ASKtraining repository](https://github.com/ASKnetCommunity/Training) are templates for creating Modules and Resources.
 
@@ -56,7 +57,7 @@ In the forked repository of the [ASKtraining repository](https://github.com/ASKn
 
 The [code](#template-code) for these templates is also provided at the end of this document.  
 
-## Using the Templates
+### Using the Templates
 
 * Go to the template in your forked repository (path provided above)
 * Click on the `Code`-Button located in the grey upper row (between `Preview` and `Blame`)
@@ -80,11 +81,11 @@ The [code](#template-code) for these templates is also provided at the end of th
 <p align="center" width="100%">
 <img width="800" alt="Create new module part 2" src="images/create_new_module_2.png"></p>
 
-## Explaining the template
+### Explaining the template
 
 The template file contains various tags, such as `name`, `id`, `url`, `tag`, `description`, etc., and includes explanations for nearly all of these tags. Explanations are introduced with a `#`. The hashtag is utilized for comments. Comments do not impact the code and are not visible when displayed. They serve to clarify the required syntax and provide hints regarding the content. Feel free to remove the explanations.
 
-### Module
+#### Module
 
 As for the module file, the `res` tag holds significant importance; 'res' stands for resource. Following this tag, all integrated resources of the module are listed within single quotes, separated by commas, identified by their `ID`. The following image provides an example of the resources used for a DIY Water Filter module.
 
@@ -96,7 +97,7 @@ The image itself should be uploaded to the folder provided for this purpose, loc
 > Training/assets/img/modules
 
 
-### Resource
+#### Resource
 
 According to the resource file, the `url` tag holds the utmost importance. It establishes the link between the #ASKtraining platform and the **Open Educational Resource**. Simply copy the OER's link and paste it after this tag.
 
@@ -113,7 +114,7 @@ Following image shows the link symbole provided by a heading.
   
 A resource can encompass various forms, such as a text document, a video, a poster, graphics, or even a tool that is required to complete the tasks within a training. 
 
-# Create a Pull Request
+# The Integration
 ## What is a Branch
 Branches are used to work on distinct features independently, ensuring that the master branch remains unaffected by any changes. When you create a repository, the master branch serves as the default. Use other branches for development purposes, and merge their changes into the master branch once they are completed. When you fork a repository, you're essentially creating your personal branch of the master branch.
 
