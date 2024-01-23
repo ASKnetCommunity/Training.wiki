@@ -24,22 +24,22 @@ Following comprehensive set of terms ensures a clear understanding of the divers
 A brief introduction to the two main areas and their distinct functionalities and elements.  
 
 ### Left Sidebar
-<!-- <p align="center" width="100%"><img width="250" src="images/training_planner/sidebar_left.png" alt="Left sidebar with modules and filter options"/><br><em>Left sidebar with modules and filter options</em></p> -->
+<p align="center" width="100%"><img width="250" src="images/training_planner/sidebar_left.png" alt="Left sidebar with modules and filter options"/><br><em>Left sidebar with modules and filter options</em></p>
 
 - __Filter moudles by tags:__ This function is initially collapsed; expand it by clicking the arrow icon on the right. A list of tags will appear; clicking on a specific tag will dynamically update the list of modules below to display those associated with the chosen tag. Multiple tags can be combined, providing modules that use one, the other, or both tags. Therefore, multiple selections do not narrow the list. Selected tags appear in a darker color than non-selected ones, and you can deselect a tag by a scecon click or simply selecting the tag "all". 
   
-<!--   <p align="center" width="100%"><img width="250" src="images/training_planner/filter_tags.png" alt="Filter modules by tags"/><br><em>Filter modules by tags - expanded</em></p> -->
+  <p align="center" width="100%"><img width="250" src="images/training_planner/filter_tags.png" alt="Filter modules by tags"/><br><em>Filter modules by tags - expanded</em></p>
   
 - __Search module by name:__ The search bar is located in the upper left corner; as you type, the list of modules will dynamically update. It filters not only by the titles but also by the content of the modules. Clear your search by using the "Clear Search" - button.
   
-<!--   <p align="center" width="100%"><img width="300" src="images/training_planner/searchbar.png" alt="Searchbar"/><br><em>Searchbar</em></p> -->
+  <p align="center" width="100%"><img width="300" src="images/training_planner/searchbar.png" alt="Searchbar"/><br><em>Searchbar</em></p>
   
 - __Modules:__ The modules are organized in a dynamic list. Utilize the filter options to locate specific modules. Easily select and add modules to your training plan by dragging and dropping them into the center of the Training Planner tool. 
     <p align="center" width="100%"><img width="250" src="images/training_planner/module_sidebar.png" alt="Module in the sidebar"/><br><em>Module in the sidebar</em></p>
 
    - __i - Button:__ Clicking on the info button opens a pop-up window that provides more details about the specific module.
    - __Select module:__ Adjacent to the info button is the option to select multiple modules simultaneously. Choose the modules you need and drop them all at once into the Training Planner.
-   - __Icons at the bottom:__
+   - __Icons at the bottom:__ At the bottom of each module, three distinct icons are featured. The left icon denotes the estimated duration of the module, the center one rates the difficulty level for the trainer, and the right one indicates the maximum number of participants.
 - time slot
 - day break
 
@@ -47,5 +47,3 @@ A brief introduction to the two main areas and their distinct functionalities an
 The main area form the center to the right side is your training planner. drop module in this area to create a training
 
 <p align="center" width="100%"><img width="200" src="images/" alt=""/><br><em>title</em></p>
-
-Lorem ipsum
