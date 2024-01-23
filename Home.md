@@ -18,3 +18,4 @@ Whether you're a contributor, trainer, or participant, this Wiki is designed to 
 
 Start exploring and enhancing your training experience now!
 
+[Find out more about the Training Planner.](https://github.com/ASKnetCommunity/Training/wiki/The-Training-Planner)

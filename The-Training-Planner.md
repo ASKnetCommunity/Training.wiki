@@ -1,1 +1,51 @@
+# Traning Planner
+
+Utilize the #ASKnet training planner to curate and organize personalized training sessions. The training planner presents a variety of modules, each containing distinct resources. Select modules effortlessly to construct your personalized training. The resources within these modules include links to external sources. The planner automatically generates a timetable with suggested breaks, allowing for personalized adjustments. Additionally, you have the option to print your training plan or save it as a PDF. The planner also provides a summary of utilized resources along with their references.
+
+- [Traning Planner](#traning-planner)
+  - [Definition of Terms](#definition-of-terms)
+  - [Overview Areas](#overview-areas)
+    - [Left Sidebar](#left-sidebar)
+    - [Main Area](#main-area)
+
+
+## Definition of Terms
+Following comprehensive set of terms ensures a clear understanding of the diverse elements within the #ASKnet training platform.
+
+- __Resource:__ A resource encompasses various educational elements such as documents, videos, or images. It can also include tools essential for training or a list of materials needed for a specific purpose. Each resource is accompanied by an open license, allowing unrestricted use. The training planner conveniently provides direct links to access these resources.  
+
+- __Module:__ Represents a unit with a specific topic, consisting of various resources. Modules have a learning objective and a time specification.  
+
+- __Training:__ An accumulation of different modules, with durations ranging from a few hours to days or weeks. You plan your training by selecting modules relevant to the substance of the training you are organizing.  
+
+- __License:__ Every resource on this platform comes with an open license, granting permission for use, sharing, and remixing of content. The standard license on this platform is CC-BY-SA 4.0 International.  
+
+## Overview Areas 
+A brief introduction to the two main areas and their distinct functionalities and elements.  
+
+### Left Sidebar
+<!-- <p align="center" width="100%"><img width="250" src="images/training_planner/sidebar_left.png" alt="Left sidebar with modules and filter options"/><br><em>Left sidebar with modules and filter options</em></p> -->
+
+- __Filter moudles by tags:__ This function is initially collapsed; expand it by clicking the arrow icon on the right. A list of tags will appear; clicking on a specific tag will dynamically update the list of modules below to display those associated with the chosen tag. Multiple tags can be combined, providing modules that use one, the other, or both tags. Therefore, multiple selections do not narrow the list. Selected tags appear in a darker color than non-selected ones, and you can deselect a tag by a scecon click or simply selecting the tag "all". 
+  
+<!--   <p align="center" width="100%"><img width="250" src="images/training_planner/filter_tags.png" alt="Filter modules by tags"/><br><em>Filter modules by tags - expanded</em></p> -->
+  
+- __Search module by name:__ The search bar is located in the upper left corner; as you type, the list of modules will dynamically update. It filters not only by the titles but also by the content of the modules. Clear your search by using the "Clear Search" - button.
+  
+<!--   <p align="center" width="100%"><img width="300" src="images/training_planner/searchbar.png" alt="Searchbar"/><br><em>Searchbar</em></p> -->
+  
+- __Modules:__ The modules are organized in a dynamic list. Utilize the filter options to locate specific modules. Easily select and add modules to your training plan by dragging and dropping them into the center of the Training Planner tool. 
+    <p align="center" width="100%"><img width="250" src="images/training_planner/module_sidebar.png" alt="Module in the sidebar"/><br><em>Module in the sidebar</em></p>
+
+   - __i - Button:__ Clicking on the info button opens a pop-up window that provides more details about the specific module.
+   - __Select module:__ Adjacent to the info button is the option to select multiple modules simultaneously. Choose the modules you need and drop them all at once into the Training Planner.
+   - __Icons at the bottom:__
+- time slot
+- day break
+
+### Main Area
+The main area form the center to the right side is your training planner. drop module in this area to create a training
+
+<p align="center" width="100%"><img width="200" src="images/" alt=""/><br><em>title</em></p>
+
 Lorem ipsum
