@@ -5,9 +5,26 @@ Utilize the #ASKnet training planner to curate and organize personalized trainin
 - [Traning Planner](#traning-planner)
   - [Definition of Terms](#definition-of-terms)
   - [Overview Areas](#overview-areas)
-    - [Left Sidebar](#left-sidebar)
-    - [Main Area](#main-area)
-
+    - [Modules Sidebar on the left](#modules-sidebar-on-the-left)
+      - [Filter moudles by tags:](#filter-moudles-by-tags)
+      - [Search module by name:](#search-module-by-name)
+      - [Modules:](#modules)
+      - [Time Slot:](#time-slot)
+      - [Day Break:](#day-break)
+    - [Training Planner](#training-planner)
+      - [Titel and description](#titel-and-description)
+      - [Automatically scheduled](#automatically-scheduled)
+      - [back to overview](#back-to-overview)
+      - [reset button](#reset-button)
+      - [edit schedule](#edit-schedule)
+      - [Introduction to the training, every training has one at beginning, default 15 min. title and duration can be changed](#introduction-to-the-training-every-training-has-one-at-beginning-default-15-min-title-and-duration-can-be-changed)
+      - [Module](#module)
+      - [Change order of Modules](#change-order-of-modules)
+    - [Summary](#summary)
+      - [Edit summary notes](#edit-summary-notes)
+    - [List of Resources and estimated costs](#list-of-resources-and-estimated-costs)
+    - [References](#references)
+    - [Print](#print)
 
 ## Definition of Terms
 Following comprehensive set of terms ensures a clear understanding of the diverse elements within the #ASKnet training platform.
@@ -23,27 +40,65 @@ Following comprehensive set of terms ensures a clear understanding of the divers
 ## Overview Areas 
 A brief introduction to the two main areas and their distinct functionalities and elements.  
 
-### Left Sidebar
+### Modules Sidebar on the left
 <p align="center" width="100%"><img width="250" src="images/training_planner/sidebar_left.png" alt="Left sidebar with modules and filter options"/><br><em>Left sidebar with modules and filter options</em></p>
 
-- __Filter moudles by tags:__ This function is initially collapsed; expand it by clicking the arrow icon on the right. A list of tags will appear; clicking on a specific tag will dynamically update the list of modules below to display those associated with the chosen tag. Multiple tags can be combined, providing modules that use one, the other, or both tags. Therefore, multiple selections do not narrow the list. Selected tags appear in a darker color than non-selected ones, and you can deselect a tag by a scecon click or simply selecting the tag "all". 
+#### Filter moudles by tags: 
+This function is initially collapsed; expand it by clicking the arrow icon on the right. A list of tags will appear; clicking on a specific tag will dynamically update the list of modules below to display those associated with the chosen tag. Multiple tags can be combined, providing modules that use one, the other, or both tags. Therefore, multiple selections do not narrow the list. Selected tags appear in a darker color than non-selected ones, and you can deselect a tag by a scecon click or simply selecting the tag "all". 
   
   <p align="center" width="100%"><img width="250" src="images/training_planner/filter_tags.png" alt="Filter modules by tags"/><br><em>Filter modules by tags - expanded</em></p>
   
-- __Search module by name:__ The search bar is located in the upper left corner; as you type, the list of modules will dynamically update. It filters not only by the titles but also by the content of the modules. Clear your search by using the "Clear Search" - button.
+#### Search module by name:
+The search bar is located in the upper left corner; as you type, the list of modules will dynamically update. It filters not only by the titles but also by the content of the modules. Clear your search by using the "Clear Search" - button.
   
   <p align="center" width="100%"><img width="300" src="images/training_planner/searchbar.png" alt="Searchbar"/><br><em>Searchbar</em></p>
   
-- __Modules:__ The modules are organized in a dynamic list. Utilize the filter options to locate specific modules. Easily select and add modules to your training plan by dragging and dropping them into the center of the Training Planner tool. 
-    <p align="center" width="100%"><img width="250" src="images/training_planner/module_sidebar.png" alt="Module in the sidebar"/><br><em>Module in the sidebar</em></p>
+#### Modules: 
+The modules are organized in a dynamic list. Utilize the filter options to locate specific modules. Easily select and add modules to your training plan by dragging and dropping them into the center of the Training Planner tool. 
 
-   - __i - Button:__ Clicking on the info button opens a pop-up window that provides more details about the specific module.
-   - __Select module:__ Adjacent to the info button is the option to select multiple modules simultaneously. Choose the modules you need and drop them all at once into the Training Planner.
-   - __Icons at the bottom:__ At the bottom of each module, three distinct icons are featured. The left icon denotes the estimated duration of the module, the center one rates the difficulty level for the trainer, and the right one indicates the maximum number of participants.
-- time slot
-- day break
+<p align="center" width="100%"><img width="250" src="images/training_planner/module_sidebar.png" alt="Module in the sidebar"/><br><em>Module in the sidebar</em></p>
 
-### Main Area
+- __i - Button:__ Clicking on the info button opens a pop-up window that provides more details about the specific module.
+- __Select module:__ Adjacent to the info button is the option to select multiple modules simultaneously. Choose the modules you need and drop them all at once into the Training Planner.
+- __Icons at the bottom:__ At the bottom of each module, three distinct icons are featured. The left icon denotes the estimated duration of the module, the center one rates the difficulty level for the trainer, and the right one indicates the maximum number of participants.
+
+#### Time Slot:
+This element can be dragged and dropped. It serves as an interruption between modules and resources, for example such as lunch and coffee breaks. Once placed in the main area, the duration is adjustable, and the time slot can be renamed.  
+
+#### Day Break:
+This element functions similarly to the Time Slot, serving to continue the training on the next day. After dropping a Day Break, the time for the following module/resource automatically starts at 9:00 am. 
+
+evtl foto von den breaks?  
+
+### Training Planner 
+The center of the platform is the area to drop your modules -> drag & drop
+
+#### Titel and description
+#### Automatically scheduled
+#### back to overview
+#### reset button
+#### edit schedule 
+#### Introduction to the training, every training has one at beginning, default 15 min. title and duration can be changed
+#### Module
+- i-button
+- x-button: removes module form the training not the platform
+- Source-button: link to source 
+- Add trainer notes
+- Introduction to module, default 15 min., rename, delete  
+- Resources
+  - link to source
+  - additonal information: author, duration, difficulty, cost. license
+  - change order of resources
+  - add notes to resources
+#### Change order of Modules
+### Summary
+#### Edit summary notes
+### List of Resources and estimated costs
+### References
+### Print
+   
+
+
 The main area form the center to the right side is your training planner. drop module in this area to create a training
 
 <p align="center" width="100%"><img width="200" src="images/" alt=""/><br><em>title</em></p>
