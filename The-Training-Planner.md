@@ -104,7 +104,7 @@ The following section provides an overview of the modules and their elements onc
 
 - __i button:__ Clicking the info button opens a pop-up window providing more details about the specific module and its resources. Navigate through all modules using the '<' and '>' icons on the left and right sides. Close the window by clicking the 'x' icon located in the upper right corner. 
   
-  <p align="center" width="100%"><img width="800" src="images/training_planner/module_lightbox.png" alt="Module view"/><br><em>Module view</em></p>
+  <p align="center" width="100%"><img width="500" src="images/training_planner/module_lightbox.png" alt="Module view"/><br><em>Module view</em></p>
   
 - x-button: removes module form the training not the platform
 - 
