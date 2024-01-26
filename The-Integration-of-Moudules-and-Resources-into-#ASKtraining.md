@@ -156,12 +156,17 @@ In this section you can find the code templates for creating Modules and Resourc
 
 ## Module
 ```
+https://github.com/ASKnetCommunity/Training/blob/41c646c542a3e7fadcf6e6d1ad35704f3e75bd40/_modules/.template/template.md?plain=1#L1-L16
+```
+
+```
 ---
+layout: module
 module:
     name: ''
     id: 'template'      #can only contain small letters, numbers, minus and underscore. needs to be the same as the file name
     url: ''     #url that is linked in the table view, can be empty
-    tag: ''     #list, just separated by blank space, e.g. 'Web Open_Source'
+    tag: ''     #comma-separated list, e.g. 'Web' or if more than 1: 'Open Source, Hardware & Repair, Sustainability, Media & Art, Community & Moderation, Data_Security & Research'
     description: ""
     pic-url: opentech.jpg
     duration: 0 #put to 0, introduction time in minutes no function currently, the resources have their own time blocks
@@ -169,8 +174,7 @@ module:
     min-trainers: 1
     difficulty: 1   #1-3, 1 is easyest
     license: '[CC-BY-SA 4.0 International](https://choosealicense.com/licenses/cc-by-sa-4.0/)'
-    res: ['']       #IDs of the resources. e.g. ['askotec'], or if more: ['askotec', 'ohg']
-    # marker
+    res: ['']       #comma-separated list e.g. 'askotec', or if more than 1: 'askotec, ohg'
 ---  
 ```
 ## Resource
@@ -185,6 +189,7 @@ resource:
     difficulty:     #1-3, 1 is easyest
     cost: 1000      #in $ (dont leave empty, but type 0 instead)
     license: #e.g. CC BY-SA 4.0
+    author: '' #add the author/organisation name in here, use [markdown](URL) formatting to link to website/reference. You can add also multiple authors via '[author 1](link1), [author 2](link2), author 3'
     # marker
 ---
 ```
