@@ -100,7 +100,7 @@ Once the modules are placed inside the Training Planner, their order can be effo
 #### Module
 The following section provides an overview of the modules and their elements once they are dropped into the Training Planner.
 
-  <p align="center" width="100%"><img width="800" src="images/training_planner/module_training.png" alt="Module placed inside the Training Planner"/><br><em>Module inside the Training Planner</em></p>
+  <p align="center" width="100%"><img width="500" src="images/training_planner/module_training.png" alt="Module placed inside the Training Planner"/><br><em>Module inside the Training Planner</em></p>
 
 - __i button:__ Clicking the info button opens a pop-up window providing more details about the specific module and its resources. Navigate through all modules using the '<' and '>' icons on the left and right sides. Close the window by clicking the 'x' icon located in the upper right corner. 
   
