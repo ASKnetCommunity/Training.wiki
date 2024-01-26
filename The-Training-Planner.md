@@ -56,7 +56,7 @@ The modules are organized in a dynamic list. Utilize the filter options to locat
 
 <p align="center" width="100%"><img width="250" src="images/training_planner/module_sidebar.png" alt="Module in the sidebar"/><br><em>Module in the sidebar</em></p>
 
-- __i - Button:__ Clicking on the info button opens a pop-up window that provides more details about the specific module.
+- __i Button:__ Clicking on the info button opens a pop-up window that provides more details about the specific module.
 - __Select module:__ Adjacent to the info button is the option to select multiple modules simultaneously. Choose the modules you need and drop them all at once into the Training Planner.
 - __Icons at the bottom:__ At the bottom of each module, three distinct icons are featured. The left icon denotes the estimated duration of the module, the center one rates the difficulty level for the trainer, and the right one indicates the maximum number of participants.
 
@@ -64,33 +64,50 @@ The modules are organized in a dynamic list. Utilize the filter options to locat
 This element can be dragged and dropped, functioning as an interruption between modules and resources, such as lunch and coffee breaks. Once placed in the main area, you can adjust its duration and rename the time slot by clicking the pen icon ('edit duration'). Apply the changes by clicking the 'Save' button; to abort, use the "x" in the upper right corner.
 
 <p align="center" width="100%"><img width="600" src="images/training_planner/edit_time_slot.png" alt="Editing the time slot"/><br><em>Editing the time slot</em></p>
-
+ 
 #### Day Break:
 This element serves the same purpose as the Time Slot, allowing for the continuation of training on the next day. After dropping a Day Break, the time for the following module/resource automatically starts at 9:00 am and includes an option to plan some introduction time. Editing the Day Break is done in the same way as editing the Time Slot.
  
+<!-- ### Back to overview -->
+
 ### Training Planner
-This is where you plan your training, the centerpiece of the platform. Modules are inserted by dragging and dropping them from the Modules Sidebar on the left side. You have the options to adjust times, modify descriptions, and specify orders. The following section describes and explains these functions. 
+This is where you plan your training – the centerpiece of the platform. Modules can be inserted by dragging and dropping them from the Modules Sidebar on the left side. As each module and resource has a specific duration, a schedule will be automatically applied, starting from 9 am. You have the options to adjust times, modify descriptions, and specify orders. The following section describes and explains these functions. 
 
 <p align="center" width="100%"><img width="800" src="images/training_planner/training_planner_main.png" alt="Overview Training Planner"/><br><em>Overview Training Planner</em></p>
-
 #### Titel and description
 Each training includes a title and a description, both of which can be edited by clicking the 'Edit Title and Description' button. A pop-up window will appear for editing, and you can save your changes by clicking the 'Save changes' button or cancel by clicking the 'x' button in the upper right corner.
 
 <p align="center" width="100%"><img width="600" src="images/training_planner/title_training.png" alt="Title of the Training"/><br><em>Title of the Training</em></p>
+
+#### Reset 
+Opposite the 'Edit Title and Description' button is the 'Reset' button (refer to figure: Title of the Training). This function restores the training planner to its original state, deleting all added modules, notes, descriptions, etc., leaving the Training Planner empty.
 
 #### Introduction into the training 
 Every training begins with an introduction, set by default to 15 minutes. You can change the title of the introduction and duration in the same way as Time Slots and Day Breaks.
 
 <p align="center" width="100%"><img width="600" src="images/training_planner/training_introduction.png" alt="Introduction into the Training"/><br><em>Introduction into the Training</em></p>
 
-#### Automatically scheduled
-#### Schedule overview
-#### back to overview
-#### reset button
-#### edit schedule 
+#### Schedule Overview
+The Training Planner provides an automatically generated schedule overview, accessible by clicking on the arrow icon (refer to figure: Schedule Overview). It lists all training modules, organized by time and day.
+
+<p align="center" width="100%"><img width="600" src="images/training_planner/schedule_overview.png" alt="Schedule Overview"/><br><em>Schedule Overview</em></p>
+
+#### Edit the schedule of the modules
+Once the modules are placed inside the Training Planner, their order can be effortlessly changed by dragging them using the 'move module' icon (refer to figure -  left side: Move modules).
+
+<p align="center" width="100%"><img width="600" src="images/training_planner/move_module_icon.png" alt="Move modules"/><br><em>Move modules</em></p>
+
 #### Module
-- i-button
+The following section provides an overview of the modules and their elements once they are dropped into the Training Planner.
+
+  <p align="center" width="100%"><img width="800" src="images/training_planner/module_training.png" alt="Module placed inside the Training Planner"/><br><em>Module inside the Training Planner</em></p>
+
+- __i button:__ Clicking the info button opens a pop-up window providing more details about the specific module and its resources. Navigate through all modules using the '<' and '>' icons on the left and right sides. Close the window by clicking the 'x' icon located in the upper right corner. 
+  
+  <p align="center" width="100%"><img width="800" src="images/training_planner/module_lightbox.png" alt="Module view"/><br><em>Module view</em></p>
+  
 - x-button: removes module form the training not the platform
+- 
 - Source-button: link to source 
 - Add trainer notes
 - Introduction to module, default 15 min., rename, delete  
