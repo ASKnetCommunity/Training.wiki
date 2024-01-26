@@ -1,5 +1,3 @@
-# Traning Planner
-
 Utilize the #ASKnet training planner to curate and organize personalized training sessions. The training planner presents a variety of modules, each containing distinct resources. Select modules effortlessly to construct your personalized training. The resources within these modules include links to external sources. The planner automatically generates a timetable with suggested breaks, allowing for personalized adjustments. Additionally, you have the option to print your training plan or save it as a PDF. The planner also provides a summary of utilized resources along with their references.
 
 <!-- - [Traning Planner](#traning-planner)
