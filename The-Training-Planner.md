@@ -38,7 +38,9 @@ Following comprehensive set of terms ensures a clear understanding of the divers
 ## Overview Areas 
 A brief introduction to the two main areas and their distinct functionalities and elements.  
 
-### Modules Sidebar on the left
+### Module Selection 
+On the left side, you'll find a comprehensive list of modules. Easily filter or search for specific ones. To add a module to your training, simply drag it from the sidebar and drop it into the training planner.
+
 <p align="center" width="100%"><img width="250" src="images/training_planner/sidebar_left.png" alt="Left sidebar with modules and filter options"/><br><em>Left sidebar with modules and filter options</em></p>
 
 #### Filter moudles by tags: 
@@ -64,16 +66,17 @@ The modules are organized in a dynamic list. Utilize the filter options to locat
 This element can be dragged and dropped, functioning as an interruption between modules and resources, such as lunch and coffee breaks. Once placed in the main area, you can adjust its duration and rename the time slot by clicking the pen icon ('edit duration'). Apply the changes by clicking the 'Save' button; to abort, use the "x" in the upper right corner.
 
 <p align="center" width="100%"><img width="600" src="images/training_planner/edit_time_slot.png" alt="Editing the time slot"/><br><em>Editing the time slot</em></p>
- 
+
 #### Day Break:
 This element serves the same purpose as the Time Slot, allowing for the continuation of training on the next day. After dropping a Day Break, the time for the following module/resource automatically starts at 9:00 am and includes an option to plan some introduction time. Editing the Day Break is done in the same way as editing the Time Slot.
  
 <!-- ### Back to overview -->
 
 ### Training Planner
-This is where you plan your training – the centerpiece of the platform. Modules can be inserted by dragging and dropping them from the Modules Sidebar on the left side. As each module and resource has a specific duration, a schedule will be automatically applied, starting from 9 am. You have the options to adjust times, modify descriptions, and specify orders. The following section describes and explains these functions. 
+This is where you plan your training – the centerpiece of the platform. Modules can be inserted by dragging and dropping them from the Modules Selection on the left side. As each module and resource has a specific duration, a schedule will be automatically applied, starting from 9 am. You have the options to adjust times, modify descriptions, and specify orders. The following section describes and explains these functions. 
 
 <p align="center" width="100%"><img width="800" src="images/training_planner/training_planner_main.png" alt="Overview Training Planner"/><br><em>Overview Training Planner</em></p>
+
 #### Titel and description
 Each training includes a title and a description, both of which can be edited by clicking the 'Edit Title and Description' button. A pop-up window will appear for editing, and you can save your changes by clicking the 'Save changes' button or cancel by clicking the 'x' button in the upper right corner.
 
@@ -102,29 +105,48 @@ The following section provides an overview of the modules and their elements onc
 
   <p align="center" width="100%"><img width="500" src="images/training_planner/module_training.png" alt="Module placed inside the Training Planner"/><br><em>Module inside the Training Planner</em></p>
 
-- __i button:__ Clicking the info button opens a pop-up window providing more details about the specific module and its resources. Navigate through all modules using the '<' and '>' icons on the left and right sides. Close the window by clicking the 'x' icon located in the upper right corner. 
+- __i Button:__ Clicking the info button (located in every module on the right upper side) opens a pop-up window providing more details about the specific module and its resources. Navigate through all modules using the '<' and '>' icons on the left and right sides. Close the window by clicking the 'x' icon located in the upper right corner. 
   
   <p align="center" width="100%"><img width="500" src="images/training_planner/module_lightbox.png" alt="Module view"/><br><em>Module view</em></p>
   
-- x-button: removes module form the training not the platform
-- 
-- Source-button: link to source 
-- Add trainer notes
-- Introduction to module, default 15 min., rename, delete  
-- Resources
-  - link to source
-  - additonal information: author, duration, difficulty, cost. license
-  - change order of resources
-  - add notes to resources
-#### Change order of Modules 
+- __x Button:__ This button removes the module from the training. The module can be found again at the end of the Module selection.
+  
+- __Source Button:__ This button provides a link to the source of the module. It will open in a new browser tab.  
+  
+- __Learning Objective :__ Gives a brief, clear statement defining what participants should be able to achieve or understand after completing the module. 
+
+- __Add trainer notes:__ This feature allows you to add personal notes to the module. By clicking on the button, a window will pop up, providing space to enter your notes, similar to the 'Edit Title and Description' function. Once the notes have been added, the icon transforms into a pen, allowing you to click on it and edit the notes (refer to figure: Different Icons within Modules).  
+  
+- __Icons:__ Five icons are displayed here, with the first three being familiar from the Module Selection—indicating the duration of the module, the difficulty level for the trainer, and the maximum number of participants. Additionally, there are two new icons denoting the minimum number of trainers and the estimated costs for the module (e.g., materials expenses). These icons are followed by the module's license.
+  
+  <!-- <p align="center" width="100%"><img width="500" src="images/training_planner/module_icons.png" alt="Different Icons within Modules"/><br><em>Different Icons within Modules</em></p> -->
+
+- __Introduction:__ This serves as an introduction to the module, with a default setting of 15 minutes (refer to figure: Different Icons within Modules). You have the option to edit or delete it. The editing process is similar to that of a Time Slot."
+
+- __Resources:__ Modules consist of various resources. Inside the module block, resources follow the same structure as modules:
+  - Link to the source
+  - Option to add notes to resources
+  - Additional information about duration, level of difficulty for the participants (contrary to the same icon in the module it is not the level of difficulty for trainers), cost, followed by the resource's author and license. 
+  
+- __Order of Resources:__ Change the order of resources within the module by simply dragging and dropping them to the desired position.
+
 ### Summary
-#### Edit summary notes
+Offers a comprehensive snapshot, encompassing the training's overall duration and module count. It analyzes participant numbers, seeking the minimum for both resources and modules to ensure the training's viability. Additionally, it calculates the minimum required trainers, considering all resources and modules, and identifies the highest difficulty level required for the trainer(s).
+
+<p align="center" width="100%"><img width="500" src="images/training_planner/summary.png" alt="Summary"/><br><em>Summary</em></p>
+
+#### Add summary notes
+Enhance the summary with personalized information about the planned training by clicking the 'Add Summary Notes' button (refer to figure: Summary). A familiar window appears, featuring a text area for entering supplementary notes.
+
 ### List of Resources and estimated costs
-### References
+The planner provides a comprehensive list of all resources, summarizing their costs. Easily adjust the quantity by either typing the number or using the arrow buttons.
+
+<p align="center" width="100%"><img width="500" src="images/training_planner/resources_costs.png" alt="List of Resources and estimated costs"/><br><em>List of Resources and estimated costs</em></p>
+
+### List of References
+Explore the list of authors who contributed their resources and modules selected for the training. Each entry in the list serves as a clickable link, providing direct access to the respective authors. Feel free to expand the list of references for a comprehensive view.
+
+<p align="center" width="100%"><img width="500" src="images/training_planner/references.png" alt="List of References"/><br><em>List of References</em></p>
+
 ### Print
-   
-
-
-The main area form the center to the right side is your training planner. drop module in this area to create a training
-
-<p align="center" width="100%"><img width="200" src="images/" alt=""/><br><em>title</em></p>
+Utilize the 'Print' button located at the bottom to generate a hard copy of your meticulously planned training or save it as a PDF document. For optimal results, use Chromium-based browsers such as Brave or Chromium.
