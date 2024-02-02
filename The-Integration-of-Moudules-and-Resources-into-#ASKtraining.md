@@ -156,10 +156,6 @@ In this section you can find the code templates for creating Modules and Resourc
 
 ## Module
 ```
-https://github.com/ASKnetCommunity/Training/blob/41c646c542a3e7fadcf6e6d1ad35704f3e75bd40/_modules/.template/template.md?plain=1#L1-L16
-```
-
-```
 ---
 layout: module
 module:
@@ -175,7 +171,7 @@ module:
     difficulty: 1   #1-3, 1 is easyest
     license: '[CC-BY-SA 4.0 International](https://choosealicense.com/licenses/cc-by-sa-4.0/)'
     res: ['']       #comma-separated list e.g. 'askotec', or if more than 1: 'askotec, ohg'
----  
+--- 
 ```
 ## Resource
 ```
@@ -188,7 +184,7 @@ resource:
     duration: 0     #in minutes
     difficulty:     #1-3, 1 is easyest
     cost: 1000      #in $ (dont leave empty, but type 0 instead)
-    license: #e.g. CC BY-SA 4.0
+    license: '' #e.g. CC BY-SA 4.0
     author: '' #add the author/organisation name in here, use [markdown](URL) formatting to link to website/reference. You can add also multiple authors via '[author 1](link1), [author 2](link2), author 3'
     # marker
 ---

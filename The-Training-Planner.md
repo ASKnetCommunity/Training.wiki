@@ -119,7 +119,7 @@ The following section provides an overview of the modules and their elements onc
   
 - __Icons:__ Five icons are displayed here, with the first three being familiar from the Module Selection—indicating the duration of the module, the difficulty level for the trainer, and the maximum number of participants. Additionally, there are two new icons denoting the minimum number of trainers and the estimated costs for the module (e.g., materials expenses). These icons are followed by the module's license.
   
-  <!-- <p align="center" width="100%"><img width="500" src="images/training_planner/module_icons.png" alt="Different Icons within Modules"/><br><em>Different Icons within Modules</em></p> -->
+  <p align="center" width="100%"><img width="500" src="images/training_planner/module_icons.png" alt="Different Icons within Modules"/><br><em>Different Icons within Modules</em></p>
 
 - __Introduction:__ This serves as an introduction to the module, with a default setting of 15 minutes (refer to figure: Different Icons within Modules). You have the option to edit or delete it. The editing process is similar to that of a Time Slot."
 
