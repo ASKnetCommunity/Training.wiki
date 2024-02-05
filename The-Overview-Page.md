@@ -1,4 +1,4 @@
-the overview page gives you a outlook to every module and its regarding resources. you can search for modlues by using filters or a searchbar and already select them for your training. also possible to have a closer look on every module with the module preview / page.
+The Overview Page provides a comprehensive preview of each module and its associated resources. Navigate through modules effortlessly by utilizing filters or the search bar, allowing you to preselect modules for your training. Dive deeper into each module using the convenient Module Preview feature.
 
 <p align="center" width="100%"><img width="600" src="images/overview_p/overview-overview.png" alt="The Overview Page"/><br><em>The Overview Page</em></p>
 
@@ -20,3 +20,10 @@ This function is initially collapsed; expand it by clicking the arrow icon on th
 
 ### Search Modules
 The search bar followes the header of the website; as you type, the list of modules will dynamically update. It filters not only by the titles but also by the content of the modules. Clear your search by using the 'Clear Search' button. 
+
+## Modules
+### Module Preview
+### Module Select
+### Resources
+### Icons
+### Tags
