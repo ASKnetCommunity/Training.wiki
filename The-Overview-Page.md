@@ -25,7 +25,7 @@ Filter modules based on the difficulty level for trainers. Choose from three lev
 ### Max. Participants
 Filter modules based on the maximum number of participants who could attend your training. The platform provides a set of numbers based on the module specifications. You can select more than one option.
 
-### Tags: 
+### Tags
 This function is initially collapsed; expand it by clicking the arrow icon on the right. A list of tags will appear; clicking on a specific tag will dynamically update the list of modules below to display those associated with the chosen tag. Multiple tags can be combined, providing modules that use one, the other, or both tags. Therefore, multiple selections do not narrow the list. Selected tags appear in a orange background color, you can deselect a tag by a second click or simply clicking 'All' in the top row.  
 
 <p align="center" width="100%"><img width="250" src="images/overview_p/filter_by_tags.png" alt="Filter modules by tags"/><br><em>Filter modules by tags</em></p>
@@ -44,7 +44,7 @@ Select the module title (orange heading in the top row of each module) to unveil
 <p align="center" width="100%"><img width="600" src="images/overview_p/module_preview.png" alt="Filter moudles by tags"/><br><em>Filter moudles by tags</em></p>
 
 ### Module Selection
-Right next to the title is a circle that allows you to select modules. When a module is selected, a checkmark appears in the circle. Once you proceed to the training planner via the 'Plan your training' button, all the selected modules will be automatically inserted into your training.
+Right next to the title is a circle that allows you to select modules (refer to figure: Single module). When a module is selected, a checkmark appears in the circle. Once you proceed to the training planner via the 'Plan your training' button, all the selected modules will be automatically inserted into your training.
 
 ### Resources
 ### Icons
