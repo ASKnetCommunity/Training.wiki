@@ -1,5 +1,23 @@
 This module guides users through the process of integrating modules and resources on #ASKtraining, providing step-by-step instructions on how to seamlessly incorporate content into the platform.
 
+<!-- - [The Repository](#the-repository)
+  - [What is a Repository](#what-is-a-repository)
+  - [Fork a Repository](#fork-a-repository)
+- [Modules and Resources](#modules-and-resources)
+  - [Creating new Modules and Resources](#creating-new-modules-and-resources)
+    - [Finding the Templates](#finding-the-templates)
+    - [Using the Templates](#using-the-templates)
+    - [Explaining the template](#explaining-the-template)
+      - [Module](#module)
+      - [Resource](#resource)
+- [The Integration](#the-integration)
+  - [What is a Branch](#what-is-a-branch)
+  - [What is a Pull Request](#what-is-a-pull-request)
+  - [Create Pull Request](#create-pull-request)
+- [Template Code](#template-code)
+  - [Module](#module-1)
+  - [Resource](#resource-1) -->
+
 # The Repository
 This unit guides you through working with the GitHub repository.
 

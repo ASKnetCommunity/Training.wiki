@@ -2,6 +2,21 @@ The Overview Page provides a comprehensive preview of each module and its associ
 
 <p align="center" width="100%"><img width="600" src="images/overview_p/overview-overview.png" alt="The Overview Page"/><br><em>The Overview Page</em></p>
 
+<!-- - ['Plan your training' Button](#plan-your-training-button)
+- [Definition of Terms](#definition-of-terms)
+- [Filter](#filter)
+  - [Difficulty Level](#difficulty-level)
+  - [Max. Participants](#max-participants)
+  - [Tags](#tags)
+  - [Search Bar](#search-bar)
+- [Modules](#modules)
+  - [Module Preview](#module-preview)
+  - [Module Selection](#module-selection)
+  - [Resources](#resources)
+  - [Icons](#icons)
+  - [Tags](#tags-1) -->
+
+
 ## 'Plan your training' Button
 Clicking this button takes you to the training planner. If you've already selected multiple modules, they will be automatically added to your training once you proceed to the training planner.
 
