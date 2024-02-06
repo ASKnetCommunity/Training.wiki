@@ -20,6 +20,8 @@ The Overview Page provides a comprehensive preview of each module and its associ
 ## 'Plan your training' Button
 Clicking this button takes you to the training planner. If you've already selected multiple modules, they will be automatically added to your training once you proceed to the training planner.
 
+<p align="center" width="100%"><img width="250" src="images/overview_p/plan_training_btn.png" alt="'Plan your training' Button"/><br><em>'Plan your training' Button</em></p>
+
 ## Definition of Terms
 Following comprehensive set of terms ensures a clear understanding of the diverse elements within the #ASKnet training platform.
 
