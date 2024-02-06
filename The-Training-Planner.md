@@ -104,11 +104,11 @@ On the left side, you'll find a comprehensive list of modules. Easily filter or 
 <p align="center" width="100%"><img width="250" src="images/training_planner/sidebar_left.png" alt="Left sidebar with modules and filter options"/><br><em>Left sidebar with modules and filter options</em></p>
 
 #### Filter moudles by tags: 
-This function is initially collapsed; expand it by clicking the arrow icon on the right. A list of tags will appear; clicking on a specific tag will dynamically update the list of modules below to display those associated with the chosen tag. Multiple tags can be combined, providing modules that use one, the other, or both tags. Therefore, multiple selections do not narrow the list. Selected tags appear in a darker color than non-selected ones, and you can deselect a tag by a scecon click or simply selecting the tag 'all'. 
+This function is initially collapsed; expand it by clicking the arrow icon on the right. A list of tags will appear; clicking on a specific tag will dynamically update the list of modules below to display those associated with the chosen tag. Multiple tags can be combined, providing modules that use one, the other, or both tags. Therefore, multiple selections do not narrow the list. Selected tags appear in a darker color than non-selected ones, and you can deselect a tag by a second click or simply selecting the tag 'all'. 
   
   <p align="center" width="100%"><img width="250" src="images/training_planner/filter_tags.png" alt="Filter modules by tags"/><br><em>Filter modules by tags - expanded</em></p>
   
-#### Search module by name:
+#### Search modules:
 The search bar is located in the upper left corner; as you type, the list of modules will dynamically update. It filters not only by the titles but also by the content of the modules. Clear your search by using the 'Clear Search' button.
   
   <p align="center" width="100%"><img width="300" src="images/training_planner/searchbar.png" alt="Searchbar"/><br><em>Searchbar</em></p>
