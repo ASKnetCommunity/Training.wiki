@@ -3,8 +3,8 @@
 
 ## The Overview Page
 
-## The #ASKtraining Planner
-[The #ASKtraining Planner](The-Training-Planner.md)
+## [The #ASKtraining Planner](https://github.com/ASKnetCommunity/Training/wiki/The-Training-Planner)
+
 - [Definition of Terms](https://github.com/ASKnetCommunity/Training/wiki/The-Training-Planner#definition-of-terms)
 - [Overview Areas](https://github.com/ASKnetCommunity/Training/wiki/The-Training-Planner#overview-areas)
   - [Training Planner](https://github.com/ASKnetCommunity/Training/wiki/The-Training-Planner#training-planner)
@@ -27,4 +27,3 @@
   - [Print](https://github.com/ASKnetCommunity/Training/wiki/The-Training-Planner#print)
 
 ## The Integration of Moudules and Resources into #ASKtraining
-
