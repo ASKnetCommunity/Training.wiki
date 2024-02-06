@@ -1,7 +1,9 @@
 # Wiki
-__[home](https://github.com/ASKnetCommunity/Training/wiki)_
+__[home](https://github.com/ASKnetCommunity/Training/wiki)__
 
-## The Training Planner
+## The Overview Page
+
+## The #ASKtraining Planner
 - [Traning Planner](#traning-planner)
   - [Definition of Terms](#definition-of-terms)
   - [Overview Areas](#overview-areas)
@@ -25,3 +27,5 @@ __[home](https://github.com/ASKnetCommunity/Training/wiki)_
       - [List of Resources and estimated costs](#list-of-resources-and-estimated-costs)
       - [References](#references)
       - [Print](#print)
+
+## The integration of Modules and Resources into #ASKtraining
