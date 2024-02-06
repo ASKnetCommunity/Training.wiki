@@ -1,6 +1,7 @@
 # Table of Content
-<!-- - [Home](https://github.com/ASKnetCommunity/Training/wiki)
+- [Home](https://github.com/ASKnetCommunity/Training/wiki)
 
+<!-- 
 ## [The Overview Page](https://github.com/ASKnetCommunity/Training/wiki/The-Overview-Page)
 - ['Plan your training' Button](https://github.com/ASKnetCommunity/Training/wiki/The-Overview-Page#plan-your-training-button)
 - [Definition of Terms](https://github.com/ASKnetCommunity/Training/wiki/The-Overview-Page#definition-of-terms)
