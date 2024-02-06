@@ -59,6 +59,8 @@
   - [Resource](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Moudules-and-Resources-into-%23ASKtraining#resource-1)
 
 
+<!-- 
+tried to change the colour of the links into black, does work local, but doesnt work on github.. :-(
 
 # Wiki
 - [<font color="pink;">Home</font>](https://github.com/ASKnetCommunity/Training/wiki)</font>
@@ -120,3 +122,4 @@
   - [<font color="pink;">Module</font>](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Moudules-and-Resources-into-%23ASKtraining#module-1)
   - [<font color="pink;">Resource</font>](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Moudules-and-Resources-into-%23ASKtraining#resource-1)
 
+ -->
