@@ -41,11 +41,16 @@ The following section provides an overview of the modules and their elements.
 ### Module Preview
 Select the module title (orange heading in the top row of each module) to unveil the module preview. Here, you'll find details about learning objectives, licenses, introduction time, maximum participants, difficulty levels for trainers, and the minimum required trainers. All associated resources are conveniently displayed, each accessible with a simple click, opening in a new tab. Navigate back to the overview effortlessly using the '<— Overview' button in the upper right corner.
 
-<p align="center" width="100%"><img width="600" src="images/overview_p/module_preview.png" alt="Filter moudles by tags"/><br><em>Filter moudles by tags</em></p>
+<p align="center" width="100%"><img width="600" src="images/overview_p/module_preview.png" alt="Module Preview"/><br><em>Module Preview</em></p>
 
 ### Module Selection
 Right next to the title is a circle that allows you to select modules (refer to figure: Single module). When a module is selected, a checkmark appears in the circle. Once you proceed to the training planner via the 'Plan your training' button, all the selected modules will be automatically inserted into your training.
 
 ### Resources
+In addition to module details, the module blocks also showcase related resources (refer to figure: Single module). These resources are clickable, allowing you to open them in a new browser tab for further exploration.
+
 ### Icons
+Following the resources, you'll find two icons: the 'Max. Participants' icon displaying the maximum number of participants, the 'Difficulty Level' icon indicating the level of difficulty for trainers, and there is also the license for the module (refer to figure: Single module). These icons are clickable and serve as filters. For instance, clicking on the 'Difficulty Level' icon dynamically updates the list of modules to show only those with the corresponding difficulty level.
+
 ### Tags
+Located at the bottom of each module block are the related tags associated with the module (refer to figure: Single module). These tags function similarly to the icons, serving as filters. Clicking on a tag dynamically updates the list of modules accordingly.
