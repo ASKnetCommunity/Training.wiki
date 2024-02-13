@@ -108,27 +108,27 @@
 </details>
 
 <details>
-   <summary>The Integration of Moudules and Resources into #ASKtraining</summary>
+   <summary>The Integration of Modules and Resources into #ASKtraining</summary>
 
-## [The Integration of Moudules and Resources into #ASKtraining](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Moudules-and-Resources-into-%23ASKtraining)
+## [The Integration of Modules and Resources into #ASKtraining](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Modules-and-Resources-into-%23ASKtraining)
 
-- [The Repository](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Moudules-and-Resources-into-%23ASKtraining#the-repository)
-  - [What is a Repository](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Moudules-and-Resources-into-%23ASKtraining#what-is-a-repository)
-  - [Fork a Repository](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Moudules-and-Resources-into-%23ASKtraining#fork-a-repository)
-- [Modules and Resources](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Moudules-and-Resources-into-%23ASKtraining#modules-and-resources)
-  - [Creating new Modules and Resources](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Moudules-and-Resources-into-%23ASKtraining#creating-new-modules-and-resources)
-    - [Finding the Templates](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Moudules-and-Resources-into-%23ASKtraining#finding-the-templates)
-    - [Using the Templates](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Moudules-and-Resources-into-%23ASKtraining#using-the-templates)
-    - [Explaining the template](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Moudules-and-Resources-into-%23ASKtraining#explaining-the-template)
-      - [Module](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Moudules-and-Resources-into-%23ASKtraining#module)
-      - [Resource](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Moudules-and-Resources-into-%23ASKtraining#resource)
-- [The Integration](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Moudules-and-Resources-into-%23ASKtraining#the-integration)
-  - [What is a Branch](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Moudules-and-Resources-into-%23ASKtraining#what-is-a-branch)
-  - [What is a Pull Request](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Moudules-and-Resources-into-%23ASKtraining#what-is-a-pull-request)
-  - [Create Pull Request](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Moudules-and-Resources-into-%23ASKtraining#create-pull-request)
-- [Template Code](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Moudules-and-Resources-into-%23ASKtraining#template-code)
-  - [Module](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Moudules-and-Resources-into-%23ASKtraining#module-1)
-  - [Resource](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Moudules-and-Resources-into-%23ASKtraining#resource-1)
+- [The Repository](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Modules-and-Resources-into-%23ASKtraining#the-repository)
+  - [What is a Repository](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Modules-and-Resources-into-%23ASKtraining#what-is-a-repository)
+  - [Fork a Repository](#fork-a-repository)
+- [Modules and Resources](#modules-and-resources)
+  - [Creating new Modules and Resources](#creating-new-modules-and-resources)
+    - [Finding the Templates](#finding-the-templates)
+    - [Using the Templates](#using-the-templates)
+    - [Explaining the template](#explaining-the-template)
+      - [Module](#module)
+      - [Resource](#resource)
+- [The Integration](#the-integration)
+  - [What is a Branch](#what-is-a-branch)
+  - [What is a Pull Request](#what-is-a-pull-request)
+  - [Create Pull Request](#create-pull-request)
+- [Template Code](#template-code)
+  - [Module](#module-1)
+  - [Resource](#resource-1)
 
    </details>
 
