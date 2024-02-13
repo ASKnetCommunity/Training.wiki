@@ -1,4 +1,4 @@
-This module guides users through the process of integrating modules and resources on #ASKtraining, providing step-by-step instructions on how to seamlessly incorporate content into the platform.
+This module serves as a comprehensive guide for users navigating the integration of modules and resources within the #ASKtraining platform. It entails the operation of a GitHub repository and its associated dataset. Through detailed, step-by-step instructions, users are seamlessly guided through the process of incorporating content into the platform, ensuring a smooth integration experience."
 
 <!-- - [The Repository](#the-repository)
   - [What is a Repository](#what-is-a-repository)
