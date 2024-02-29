@@ -23,7 +23,7 @@ Explore the __#ASKtraining Wiki__ to discover how to assemble your own training,
 - Understand the organization and structure of training plans.
 - Discover best practices for creating effective and engaging modules.
 
-[Find out more about the integration of Modules and Resources.](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Moudules-and-Resources-into-%23ASKtraining)  
+[Find out more about the integration of Modules and Resources.](https://github.com/ASKnetCommunity/Training/wiki/The-Integration-of-Modules-and-Resources-into-%23ASKtraining)  
 
 
 __Start exploring and enhancing your training experience now!__
