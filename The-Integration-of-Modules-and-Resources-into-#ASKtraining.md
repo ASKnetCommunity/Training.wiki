@@ -170,7 +170,7 @@ After commiting (safing) your modifications the overview of your forked reposito
 After you've opened your personal pull request, your modifications will undergo a review by members of the #ASKnet team. Once the changes are approved, they will be merged into the master branch.
 
 # Template Code
-In this section you can find the code templates for creating Modules and Resources for #ASKtraining
+In this section you can find the code templates for creating Modules and Resources for #ASKtraining. Get the __original Template code__ for [Modules](https://github.com/ASKnetCommunity/Training/blob/main/_modules/.template/template.md?plain=1) and [Resources](https://github.com/ASKnetCommunity/Training/blob/main/_resources/.template/template.md?plain=1) with the links.
 
 ## Module
 ```
@@ -188,8 +188,8 @@ module:
     min-trainers: 1
     difficulty: 1   #1-3, 1 is easyest
     license: '[CC-BY-SA 4.0 International](https://choosealicense.com/licenses/cc-by-sa-4.0/)'
-    res: ''       #comma-separated list e.g. 'askotec', or if more than 1: 'askotec, ohg'
---- 
+    res: ['']       #comma-separated list e.g. 'askotec', or if more than 1: 'askotec, ohg'
+---  
 ```
 ## Resource
 ```
@@ -202,7 +202,7 @@ resource:
     duration: 0     #in minutes
     difficulty:     #1-3, 1 is easyest
     cost: 1000      #in $ (dont leave empty, but type 0 instead)
-    license: '' #e.g. CC BY-SA 4.0
+    license: #e.g. CC BY-SA 4.0
     author: '' #add the author/organisation name in here, use [markdown](URL) formatting to link to website/reference. You can add also multiple authors via '[author 1](link1), [author 2](link2), author 3'
     # marker
 ---
