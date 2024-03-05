@@ -2,7 +2,7 @@
 - [Home](https://github.com/ASKnetCommunity/Training/wiki)
 
 <details>
-   <summary>The Overview Page</summary>
+   <summary>The Module Overview Page</summary>
   
   ## [The Module Overview Page](https://github.com/ASKnetCommunity/Training/wiki/The-Module-Overview-Page)
 - ['Plan your training' Button](https://github.com/ASKnetCommunity/Training/wiki/The-Module-Overview-Page#plan-your-training-button)
