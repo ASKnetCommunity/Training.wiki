@@ -1,4 +1,4 @@
-The Overview Page provides a comprehensive preview of each module and its associated resources. Navigate through modules effortlessly by utilizing filters or the search bar, allowing you to preselect modules for your training. Dive deeper into each module using the convenient Module Preview feature.
+The Module Overview Page provides a comprehensive preview of each module and its associated resources. Navigate through modules effortlessly by utilizing filters or the search bar, allowing you to preselect modules for your training. Dive deeper into each module using the convenient Module Preview feature.
 
 <p align="center" width="100%"><img width="600" src="images/overview_p/overview-overview.png" alt="The Overview Page"/><br><em>The Overview Page</em></p>
 

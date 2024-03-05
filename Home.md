@@ -9,7 +9,7 @@ Explore the __#ASKtraining Wiki__ to discover how to assemble your own training,
 - Learn how to efficiently navigate through modules using filters and the search bar.
 - Explore the functionality of the training planner and how to automatically add selected modules to your training plan.
 
-[Find out more about the Overview Page.](https://github.com/ASKnetCommunity/Training/wiki/The-Overview-Page)
+[Find out more about the Overview Page.](https://github.com/ASKnetCommunity/Training/wiki/The-Module-Overview-Page)
 
 ## The Training Planner
 - Get started with the #ASKnet Training Planner.
