@@ -4,14 +4,14 @@ Whether you're a contributor, trainer, or participant, this Wiki is designed to 
 
 Explore the __#ASKtraining Wiki__ to discover how to assemble your own training, work with modules and resources and learn how the come together on our platform. This space serves as a comprehensive guide on integrating and navigating the diverse training content available.
 
-## The Overview Page
+## The Module Overview Page
 - Gain a comprehensive understanding of each module and its resources
 - Learn how to efficiently navigate through modules using filters and the search bar.
 - Explore the functionality of the training planner and how to automatically add selected modules to your training plan.
 
 [Find out more about the Overview Page.](https://github.com/ASKnetCommunity/Training/wiki/The-Module-Overview-Page)
 
-## The Training Planner
+## The #ASKtraining Planner
 - Get started with the #ASKnet Training Planner.
 - Explore the user interface and understand its functionalities.
 - Learn how to customize your training plan, including titles, descriptions, trainers, and schedules.  
