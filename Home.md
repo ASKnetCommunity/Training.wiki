@@ -27,3 +27,8 @@ Explore the __#ASKtraining Wiki__ to discover how to assemble your own training,
 
 
 __Start exploring and enhancing your training experience now!__
+
+You can find a tutorial on how to use the Module Overview Page and the #ASKtraining Planner [here](
+https://walthierer.github.io/walthierer.asktraining-tutorial.github.io/). The tutorial includes short screen recordings displaying the functions of both sections.
+
+https://walthierer.github.io/walthierer.asktraining-tutorial.github.io/
